@@ -1,0 +1,17 @@
+[
+  {
+    "id": "F1",
+    "port": "Bay",
+    "next_port": "Cove"
+  },
+  {
+    "id": "F2",
+    "port": "Cove",
+    "next_port": "Bay"
+  },
+  {
+    "id": "F3",
+    "port": "Bay",
+    "next_port": "Pier"
+  }
+]
