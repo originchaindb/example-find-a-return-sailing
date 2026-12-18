@@ -1,6 +1,6 @@
 # Find a return sailing
 
-**Coastal ferries** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3206) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-return-sailing)
+**Coastal ferries** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3206)
 
 **Can this ferry bring us home?** A ferry map lists one direction per sailing. A line to a pier doesn't guarantee a trip back, so let's check both ends.
 
